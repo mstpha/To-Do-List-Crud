@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        table,
+        tbody,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        input {
+            border: 1px solid black;
+        }
+        .hide{
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="max-w-4xl mx-auto px-4 py-8">
+
+        <button id="addTask" onclick="showTaskForm()"
+        
+        class="bg-blue-600 border-2 px-4 py-2 rounded hover:bg-green-600">Add Task</button>
+        <div id="editing" class="hide"> Edit The Task Data</div>
+
+    <div id="AddTask" class="hide">
+        tache: <input id="tache">
+        etat: <select id="etat">
+            <option value="done"> done</option>
+            <option value="pending"> pending</option>
+        </select>
+        <button type="submit" id="submitting" onclick="addToList()"
+            class="bg-blue-600 border-2 px-4 py-2 rounded hover:bg-blue-600">Add</button>
+        <p id="editingbutton"></p>
+    </div>
+    <div id="updateTask" class="hide">
+        tache: <input id="tacheUpdate">
+        etat: <select id="etatUpdate">
+            <option value="done"> done</option>
+            <option value="pending"> pending</option>
+        </select>
+        <button type="submit" id="editingBtn"
+            >Edit</button>
+        <p id="editingbutton"></p>
+    </div>
+        <div><b>To Do List</b></div>
+        <table class=" w-full  no-spacing" id="myTable">
+            <tbody>
+                <tr>
+                    <th>id</th>
+                    <th>tache</th>
+                    <th>etat</th>
+                    <th>editer</th>
+                    <th>supprimer</th>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="main.js"> </script>
+</body>
+
+</html>
